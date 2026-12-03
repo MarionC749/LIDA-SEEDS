@@ -270,24 +270,24 @@ def build_community_tab(row):
             #About the Venue
             *info_section('📍 About the Venue', [
                 ("Entry Conditions", row['Entry_Conditions']),
-                ("Day and Time", row['Day_and_Time_(LGAP)']),
-                ("Ongoing or set programs?", row['Ongoing_or_set_programs?_(LGAP)']),
-                ("All year or seasonal?", row['All_year_or_seasonal?_(LGAP)']),
-                ("Seasonal Details", row['Seasonal_details_(LGAP)']),
-                ("One location?", row['one_location_(LGAP)']),
+                ("Day and Time", row['Day_and_Time']),
+                ("Ongoing or set programs?", row['Ongoing_or_set_programs?']),
+                ("All year or seasonal?", row['All_year_or_seasonal?']),
+                ("Seasonal Details", row['Seasonal_details']),
+                ("One location?", row['one_location']),
                 ("Location Description", row['Location_Description']),
-                ("Postcode", row['Postcode_(FWC)']),
+                ("Postcode", row['Postcode']),
                 ("Site Accessibility", combine_entries(
-                    row['Site_Accessibility_(LGAP)'],
-                    row['Site_Accessibility_(LGAP)_Desc']
+                    row['Site_Accessibility'],
+                    row['Site_Accessibility_Desc']
                  )),
-                ("Toilets", row['Toilets_(LGAP)']),
-                ("Indoor Space", row['Indoor_Space_(LGAP)']),
+                ("Toilets", row['Toilets']),
+                ("Indoor Space", row['Indoor_Space']),
                 ("Indoor Type", combine_entries(
-                    row['Indoor_Type_(LGAP)'],
-                    row['Indoor_Other_(LGAP)']
+                    row['Indoor_Type'],
+                    row['Indoor_Other']
                 )),
-                ("Transport support available", row['Transport_Support_(LGAP)']),
+                ("Transport support available", row['Transport_Support']),
             ]),
             html.Br(),
             
@@ -310,9 +310,9 @@ def build_community_tab(row):
             *info_section('📞 Contact', [
                 ("Contact", row['Contact_Name']),
                 ("Email", row['Email']),
-                ("Phone number", row['Phone_Number_(LGAP)']),
+                ("Phone number", row['Phone_Number']),
                 ("Website", row['Website_Link']),
-                ("Facebook", row['Facebook_(FWC)']),
+                ("Facebook", row['Facebook']),
             ]),
             
             html.Br(),
